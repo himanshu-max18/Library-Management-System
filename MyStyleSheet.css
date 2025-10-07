@@ -1,0 +1,17 @@
+﻿.footerlinks {
+    color: white;
+    text-decoration: none;
+}
+    .footerlinks:hover {
+        color: #ffd800;
+    }
+#footer1 {
+   
+    background-color: #762b00;
+}
+#footer2 {
+    background-color:#531f00;
+}
+#look {
+    color: #ffd800;
+}
